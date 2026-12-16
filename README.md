@@ -20,6 +20,9 @@ A dark-themed personal portfolio built with React 18 + Vite. No UI frameworks â€
 npm install
 npm run dev
 # Opens at http://localhost:5173
+
+npm test
+# Runs the tests for the picking demo
 ```
 
 ---
@@ -30,6 +33,7 @@ npm run dev
 src/
   components/
     Hero.jsx / Hero.css
+    Work.jsx / Work.css
     About.jsx / About.css
     Experience.jsx / Experience.css
     Skills.jsx / Skills.css
@@ -37,6 +41,11 @@ src/
     Contact.jsx / Contact.css
     Navbar.jsx / Navbar.css
     Footer.jsx
+  demo/
+    pickingFlow.js        rules of the robot picking demo
+    pickingFlow.test.js   tests for those rules
+    Demo.jsx / Demo.css   the screen
+    Robot.jsx             the robot drawing
   styles/
     global.css
   hooks/

@@ -119,7 +119,7 @@
   color: var(--accent2);
 }
 
-@media (max-width: 680px) {
+@media (max-width: 880px) {
   .navbar__links {
     display: none;
   }

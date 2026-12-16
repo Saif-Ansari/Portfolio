@@ -50,7 +50,7 @@ export default function Contact() {
         <div className="contact__inner">
           <div className="contact__left fade-up" style={{ '--delay': '200ms' }}>
             <p className="contact__desc">
-              I&apos;m open to senior remote frontend roles globally. If you&apos;re building
+              I&apos;m open to senior frontend roles, remote or on-site. If you&apos;re building
               something ambitious — especially in robotics, real-time systems, or
               complex web applications — I&apos;d love to hear from you.
             </p>
@@ -89,23 +89,29 @@ export default function Contact() {
           </div>
 
           <form className="contact__form fade-up" style={{ '--delay': '320ms' }} onSubmit={handleSubmit}>
+            <label className="contact__label" htmlFor="contact-name">Your name</label>
             <input
+              id="contact-name"
               type="text"
               name="name"
-              placeholder="Your name"
+              autoComplete="name"
               value={form.name}
               onChange={handleChange}
               required
             />
+            <label className="contact__label" htmlFor="contact-email">Your email</label>
             <input
+              id="contact-email"
               type="email"
               name="email"
-              placeholder="Your email"
+              autoComplete="email"
               value={form.email}
               onChange={handleChange}
               required
             />
+            <label className="contact__label" htmlFor="contact-message">Your message</label>
             <textarea
+              id="contact-message"
               name="message"
               placeholder="What are you working on?"
               value={form.message}
@@ -116,7 +122,7 @@ export default function Contact() {
               {status === 'sending' ? 'Sending…' : status === 'sent' ? 'Message sent ✓' : status === 'error' ? 'Failed, try again →' : 'Send message →'}
             </button>
             {status === 'error' && (
-              <p style={{ color: 'var(--color-accent, #e05)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
+              <p role="alert" style={{ color: 'var(--color-accent, #e05)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
                 Something went wrong. You can also email me directly at {CONTACT_EMAIL}.
               </p>
             )}

@@ -1,11 +1,12 @@
 import { useState, useEffect } from 'react'
 import './Navbar.css'
 
-// ─── Paste your Google Drive / Dropbox share URL here ────────────────────────
-const RESUME_URL = 'https://drive.google.com/file/d/1nOFZRbTUAbdFNefIUhQHoBrZ8lEB_iOY/view?usp=sharing'
+// ─── To update the resume, upload a new version of the file in Google Drive (the link stays the same) ───
+const RESUME_URL = 'https://drive.google.com/file/d/14cEOxTmGl4FIe91sIi6onz8abaCt2jci/view'
 // ─────────────────────────────────────────────────────────────────────────────
 
 const links = [
+  { label: 'Work', href: '#work' },
   { label: 'About', href: '#about' },
   { label: 'Experience', href: '#experience' },
   { label: 'Skills', href: '#skills' },
@@ -25,29 +26,17 @@ export default function Navbar() {
       const el = document.documentElement
       const scrollHeight = el.scrollHeight - el.clientHeight
       setProgress(scrollHeight > 0 ? (window.scrollY / scrollHeight) * 100 : 0)
+
+      // Active section = the last one whose top has passed 40% of the screen
+      const line = window.innerHeight * 0.4
+      const current = links.findLast(
+        (l) => document.getElementById(l.href.slice(1))?.getBoundingClientRect().top <= line
+      )
+      setActiveSection(current?.href ?? '')
     }
+    onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
-  }, [])
-
-  useEffect(() => {
-    const sectionEls = links
-      .map((l) => document.getElementById(l.href.slice(1)))
-      .filter(Boolean)
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setActiveSection('#' + entry.target.id)
-          }
-        })
-      },
-      { rootMargin: '-40% 0px -55% 0px', threshold: 0 }
-    )
-
-    sectionEls.forEach((el) => observer.observe(el))
-    return () => observer.disconnect()
   }, [])
 
   const handleNavClick = () => setMenuOpen(false)
@@ -85,6 +74,7 @@ export default function Navbar() {
         className={`navbar__burger ${menuOpen ? 'navbar__burger--open' : ''}`}
         onClick={() => setMenuOpen((o) => !o)}
         aria-label="Toggle menu"
+        aria-expanded={menuOpen}
       >
         <span /><span /><span />
       </button>
@@ -108,7 +98,7 @@ export default function Navbar() {
             onClick={handleNavClick}
             className="navbar__mobile-resume"
           >
-            Download Resume
+            View Resume
           </a>
         </div>
       )}

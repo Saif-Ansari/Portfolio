@@ -1,3 +1,4 @@
+import Robot from '../demo/Robot'
 import './Hero.css'
 
 export default function Hero() {
@@ -14,44 +15,24 @@ export default function Hero() {
 
             <h1 className="hero__name">
               Saif Ansari<br />
-              <em>Frontend Engineer</em>
+              <em>Senior Frontend Engineer</em>
             </h1>
 
-            <p className="hero__title">Turning complex systems into <em>intuitive experiences</em></p>
+            <p className="hero__title">I build the apps warehouse teams use to <em>work with robots</em></p>
 
             <p className="hero__desc">
-              I craft high-performance frontend systems for complex, real-time
-              applications — from warehouse robotics dashboards to scalable
-              micro-frontend architectures.
+              For nearly 8 years I&apos;ve built React and TypeScript products, from
+              the first spec to production. These days I also work on how our whole
+              team plans, builds, and improves features.
             </p>
 
             <div className="hero__cta">
               <a href="#contact" className="btn-primary">Get in touch</a>
-              <a href="#experience" className="btn-ghost">View my work</a>
+              <a href="#demo" className="btn-ghost">Try the robot demo</a>
             </div>
           </div>
 
-          <div className="hero__terminal" aria-hidden="true">
-            <div className="hero__terminal-bar">
-              <span className="hero__tbar-dot hero__tbar-dot--red" />
-              <span className="hero__tbar-dot hero__tbar-dot--yellow" />
-              <span className="hero__tbar-dot hero__tbar-dot--green" />
-              <span className="hero__tbar-title">~/saif — zsh</span>
-            </div>
-            <div className="hero__terminal-body">
-              <p className="t-cmd">$ whoami</p>
-              <p className="t-out">&gt; Saif Ansari · Frontend Engineer</p>
-              <div className="t-gap" />
-              <p className="t-cmd">$ cat stack.txt</p>
-              <p className="t-out">&gt; React  TypeScript  Webpack&nbsp;MF</p>
-              <p className="t-out">&gt; Mapbox  Redux  ROS  WebSockets</p>
-              <div className="t-gap" />
-              <p className="t-cmd">$ echo $STATUS</p>
-              <p className="t-out">&gt; open_to_remote: true ✓</p>
-              <div className="t-gap" />
-              <p className="t-cmd">$ <span className="t-cursor">▌</span></p>
-            </div>
-          </div>
+          <Robot className="hero__robot" />
         </div>
       </div>
 

@@ -118,3 +118,8 @@
     gap: 2.5rem;
   }
 }
+
+.contact__label {
+  font-size: 13px;
+  color: var(--text-muted);
+}

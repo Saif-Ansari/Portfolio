@@ -2,18 +2,15 @@ import { useInView } from '../hooks/useInView'
 import './About.css'
 
 const highlights = [
-  { label: 'Current role', value: 'Senior Frontend Engineer — Rapyuta Robotics' },
-  { label: 'Experience', value: '7 years in frontend engineering' },
-  { label: 'Location', value: 'Nagpur, India · Open to remote globally' },
+  { label: 'Location', value: 'Nagpur, India · Open to remote or on-site' },
   { label: 'Specialty', value: 'Real-time UIs · Micro-frontends · Robotics' },
   { label: 'Previously', value: 'Kuliza Technologies · 3 yrs · React · insurance & SaaS' },
 ]
 
 const stats = [
-  { num: '7+', label: 'Years experience' },
-  { num: '2',  label: 'Companies' },
-  { num: '1',  label: 'Platform owned' },
-  { num: '∞',  label: 'Problems solved' },
+  { num: '~8', label: 'Years experience' },
+  { num: '18 → 2 MB', label: 'Cloud platform bundle' },
+  { num: '~70%', label: 'Faster initial load' },
 ]
 
 export default function About() {
@@ -23,8 +20,8 @@ export default function About() {
       <div className="container" ref={ref}>
         <p className="section-eyebrow fade-up">About me</p>
         <h2 className="section-title fade-up" style={{ '--delay': '80ms' }}>
-          Building interfaces that<br />
-          <em>think at machine speed</em>
+          Software for people<br />
+          <em>who work with robots</em>
         </h2>
         <div className="section-divider fade-up" style={{ '--delay': '140ms' }} />
 
@@ -40,19 +37,26 @@ export default function About() {
         <div className="about__grid">
           <div className="about__text fade-up" style={{ '--delay': '340ms' }}>
             <p>
-              I&apos;m a Senior Frontend Engineer with 7 years of experience building
-              production-grade web applications. Currently the sole frontend engineer
-              at Rapyuta Robotics, a Japanese robotics company, where I own the entire
-              frontend from architecture to deployment.
+              I&apos;m a Senior Frontend Engineer at Rapyuta Robotics, a Japanese
+              robotics company. I build the apps that warehouse operators and managers
+              use every day, and I like owning the work from the first spec to production.
             </p>
             <p>
-              My work sits at the intersection of real-time data, complex UI, and
-              performance — things like live robot state visualization, micro-frontend
-              federation, and warehouse management interfaces used by operators on the floor.
+              Early in my career, I only focused on the frontend. With time, I realized
+              that understanding the whole system and the business matters just as much.
+              So now I take more initiative. I help assign tasks, and I ask our PM what
+              problems they face so I can help solve them. I try to fix things in a way
+              that can help the whole organization, not just my team.
             </p>
             <p>
-              I&apos;ve worked onsite in Tokyo collaborating directly with hardware and
-              robotics teams, giving me a rare perspective on the full loop from robot to screen.
+              One example: on site visits, we kept noticing things to improve, but there
+              was no clear way to report them. I talked to my lead and our PM, and started
+              a small process for it. If it works for our team, I want to share it with
+              the whole company.
+            </p>
+            <p>
+              I&apos;ve also worked onsite in Japan, debugging live robots and fixing UI
+              issues alongside the people who run them.
             </p>
           </div>
 

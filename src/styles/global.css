@@ -8,8 +8,8 @@
   --border: rgba(255, 255, 255, 0.08);
   --border-accent: rgba(255, 255, 255, 0.15);
   --text: #f0ede8;
-  --text-muted: #888885;
-  --text-dim: #555552;
+  --text-muted: #a9a9a4;
+  --text-dim: #8c8c88;
   --accent: #c8b69a;
   --accent2: #e8d5b8;
   --accent-glow: rgba(200, 182, 154, 0.12);
@@ -42,7 +42,7 @@ body {
   font-family: var(--sans);
   font-size: 15px;
   line-height: 1.65;
-  font-weight: 300;
+  font-weight: 400;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -167,7 +167,7 @@ section {
    ===================== */
 @media (max-width: 680px) {
   section {
-    padding: 5rem 0;
+    padding: 3.5rem 0;
   }
 
   .container {

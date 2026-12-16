@@ -2,48 +2,11 @@ import { useInView } from '../hooks/useInView'
 import './Skills.css'
 
 // ─── Edit your skills here ────────────────────────────────────────────────────
-// Each skill has a name and a level (0–100) shown as an animated progress bar.
 const skillGroups = [
-  {
-    id: 1,
-    title: 'Core',
-    skills: [
-      { name: 'React', level: 95 },
-      { name: 'TypeScript', level: 92 },
-      { name: 'JavaScript (ES2022+)', level: 95 },
-      { name: 'Tailwind CSS', level: 88 },
-    ],
-  },
-  {
-    id: 2,
-    title: 'Architecture',
-    skills: [
-      { name: 'Webpack Module Federation', level: 88 },
-      { name: 'Micro-frontends', level: 88 },
-      { name: 'Redux', level: 90 },
-      { name: 'Ionic / Capacitor', level: 85 },
-    ],
-  },
-  {
-    id: 3,
-    title: 'Visualization & Real-time',
-    skills: [
-      { name: 'Canvas APIs', level: 88 },
-      { name: 'Mapbox', level: 82 },
-      { name: 'WebSockets', level: 88 },
-      { name: 'ROS topics', level: 80 },
-    ],
-  },
-  {
-    id: 4,
-    title: 'Quality & Tooling',
-    skills: [
-      { name: 'Jest', level: 88 },
-      { name: 'React Testing Library', level: 88 },
-      { name: 'MSW', level: 80 },
-      { name: 'Git', level: 92 },
-    ],
-  },
+  { id: 1, title: 'Core', skills: ['React', 'TypeScript', 'JavaScript', 'HTML', 'CSS', 'Tailwind CSS'] },
+  { id: 2, title: 'Architecture & mobile', skills: ['Micro-frontends', 'Module Federation', 'Redux Toolkit', 'RTK Query', 'Ionic', 'Capacitor'] },
+  { id: 3, title: 'Real-time & visualization', skills: ['WebSockets', 'SSE', 'ROS topics', 'Canvas', 'deck.gl', 'Mapbox', 'Recharts'] },
+  { id: 4, title: 'Testing, tooling & backend', skills: ['Jest', 'React Testing Library', 'MSW', 'Webpack 5', 'Git', 'Node.js', 'FastAPI'] },
 ]
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -62,25 +25,11 @@ export default function Skills() {
           {skillGroups.map((group, i) => (
             <div key={group.id} className="skills__group fade-up" style={{ '--delay': `${200 + i * 80}ms` }}>
               <div className="skills__group-title">{group.title}</div>
-              <div className="skills__bars">
-                {group.skills.map((skill, j) => (
-                  <div key={skill.name} className="skills__bar-row">
-                    <div className="skills__bar-label">
-                      <span className="skills__bar-name">{skill.name}</span>
-                      <span className="skills__bar-pct">{skill.level}%</span>
-                    </div>
-                    <div className="skills__bar-track">
-                      <div
-                        className="skills__bar-fill"
-                        style={{
-                          '--bar-width': `${skill.level}%`,
-                          '--bar-delay': `${300 + i * 80 + j * 55}ms`,
-                        }}
-                      />
-                    </div>
-                  </div>
+              <ul className="skills__items">
+                {group.skills.map((skill) => (
+                  <li key={skill} className="skills__pill">{skill}</li>
                 ))}
-              </div>
+              </ul>
             </div>
           ))}
         </div>

@@ -1,0 +1,336 @@
+.demo,
+.hero {
+  --tote: #86b3cf;
+  --warn: #f0a63a;
+  --robot-frame: #59636a;
+  --robot-body: #2c343a;
+}
+
+.demo .section-title {
+  margin-bottom: 0.75rem;
+}
+
+.demo__intro {
+  max-width: 60ch;
+  color: var(--text-muted);
+  font-size: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+/* ── Warehouse floor ── */
+.demo__track {
+  position: relative;
+  height: 150px;
+  border-bottom: 3px solid #d9b84a;
+}
+
+/* One column per stop. The robot box is as wide as one column, so it moves by 100% a stop. */
+.demo__robot {
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 25%;
+  display: flex;
+  justify-content: center;
+  transform: translateX(calc(var(--stop) * 100%));
+  transition: transform 1.7s cubic-bezier(0.45, 0.05, 0.35, 1);
+}
+
+.demo__robot svg {
+  height: 140px;
+}
+
+.demo__stops {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 0.6rem 0 1.5rem;
+}
+
+.demo__stops li {
+  text-align: center;
+  font-size: 14px;
+  color: var(--text-dim);
+}
+
+.demo__stops .is-here {
+  color: var(--text);
+  font-weight: 500;
+}
+
+/* ── The robot's screen: light and high contrast, like a real one ── */
+.demo__screen {
+  position: relative;
+  background: #f5f7f8;
+  color: #12191d;
+  border: 10px solid #2c343a;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.demo__bar {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 0.7rem 1.25rem;
+  background: #12191d;
+  color: #dfe6e9;
+  font-size: 14px;
+}
+
+.demo__stage {
+  font-weight: 500;
+  color: #fff;
+}
+
+.demo__net {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.demo__net::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #62c884;
+}
+
+.demo__net--off::before {
+  background: var(--warn);
+}
+
+.demo__body {
+  min-height: 330px;
+  padding: 1.5rem 1.5rem 1.75rem;
+}
+
+.demo__instruction {
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1.3;
+  margin-bottom: 1.5rem;
+  outline: none;
+}
+
+.demo__note {
+  max-width: 50ch;
+  color: #47555d;
+}
+
+.demo__done .demo__btn {
+  margin-top: 1.25rem;
+}
+
+.demo__pick {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.demo__location {
+  font-size: 3rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.demo__product-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.demo__item {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+}
+
+.demo__product-name {
+  font-size: 1.15rem;
+}
+
+.demo__row,
+.demo__choice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.demo__handover {
+  max-width: 240px;
+}
+
+.demo__exception {
+  margin-top: 0.5rem;
+  font-size: 14px;
+  color: #7a4a00;
+}
+
+.demo__btn {
+  min-height: 48px;
+  padding: 0 1.25rem;
+  border: 1.5px solid #9aa8af;
+  border-radius: 8px;
+  background: #fff;
+  color: #12191d;
+  font: 500 15px var(--sans);
+  cursor: pointer;
+}
+
+.demo__btn--main {
+  background: #1b5f8a;
+  border-color: #1b5f8a;
+  color: #fff;
+}
+
+.demo__btn--warn {
+  background: var(--warn);
+  border-color: var(--warn);
+}
+
+.demo__btn:hover:not(:disabled) {
+  box-shadow: inset 0 0 0 100px rgba(0, 0, 0, 0.08);
+}
+
+.demo__btn:disabled {
+  background: #e6ebed;
+  border-color: #e6ebed;
+  color: #56646b;
+  cursor: default;
+}
+
+.demo__btn:focus-visible,
+.demo__cut:focus-visible {
+  outline: 3px solid #4da3d8;
+  outline-offset: 2px;
+}
+
+.demo__totes {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.demo__tote {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-height: 92px;
+  padding: 0.75rem 1rem;
+  border-radius: 6px 6px 16px 16px;
+  background: #cfe0ea;
+}
+
+.demo__tote--unused {
+  background: #e6ebed;
+  color: #56646b;
+}
+
+.demo__tote--complete {
+  background: #bfe5cb;
+}
+
+.demo__tote--exception {
+  background: #fbd9a3;
+}
+
+.demo__tote-letter {
+  font-size: 1.75rem;
+  font-weight: 500;
+}
+
+.demo__tote-count {
+  font-size: 1.05rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.demo__tote .demo__btn,
+.demo__tote-state {
+  margin-left: auto;
+}
+
+.demo__tote-state {
+  font-weight: 500;
+}
+
+.demo__offline {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  padding: 0.9rem 1.5rem;
+  background: var(--warn);
+  color: #12191d;
+  font-size: 15px;
+}
+
+.demo__offline strong {
+  font-weight: 500;
+}
+
+.demo__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  margin-top: 1.25rem;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.demo__cut {
+  min-height: 44px;
+  padding: 0 1.1rem;
+  border: 1px solid var(--warn);
+  border-radius: 8px;
+  background: none;
+  color: var(--warn);
+  font: 500 14px var(--sans);
+  cursor: pointer;
+}
+
+.demo__cut:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+@media (max-width: 680px) {
+  .demo__screen {
+    border-width: 6px;
+  }
+  .demo__body {
+    min-height: 500px;
+    padding: 1.25rem 1rem 7rem;
+  }
+  .demo__pick {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+  .demo__location {
+    font-size: 2.4rem;
+  }
+  .demo__product-row {
+    margin: 0.75rem 0 1rem;
+  }
+  .demo__item {
+    width: 56px;
+    height: 56px;
+  }
+  .demo__tote {
+    min-height: 76px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .demo__robot {
+    transition: none;
+  }
+}
