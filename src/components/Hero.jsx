@@ -10,7 +10,7 @@ export default function Hero() {
           <div className="hero__text">
             <div className="hero__label">
               <span className="hero__dot" aria-hidden="true" />
-              Available for new opportunities
+              Open to remote roles and relocation
             </div>
 
             <h1 className="hero__name">
@@ -21,9 +21,9 @@ export default function Hero() {
             <p className="hero__title">I build the apps warehouse teams use to <em>work with robots</em></p>
 
             <p className="hero__desc">
-              For nearly 8 years I&apos;ve built React and TypeScript products, from
-              the first spec to production. These days I also work on how our whole
-              team plans, builds, and improves features.
+              I build React and TypeScript applications for live fleet monitoring,
+              offline picking and warehouse operations. I own the work from
+              the first specification through production support.
             </p>
 
             <div className="hero__cta">

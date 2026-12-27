@@ -42,17 +42,14 @@ export default function About() {
               use every day, and I like owning the work from the first spec to production.
             </p>
             <p>
-              Early in my career, I only focused on the frontend. With time, I realized
-              that understanding the whole system and the business matters just as much.
-              So now I take more initiative. I help assign tasks, and I ask our PM what
-              problems they face so I can help solve them. I try to fix things in a way
-              that can help the whole organization, not just my team.
+              I work with Customer Success to understand feature requests and what
+              warehouse teams are trying to do. I also help our engineering team
+              improve how we plan and deliver those features.
             </p>
             <p>
-              One example: on site visits, we kept noticing things to improve, but there
-              was no clear way to report them. I talked to my lead and our PM, and started
-              a small process for it. If it works for our team, I want to share it with
-              the whole company.
+              During site visits, we often spotted problems that were hard to track
+              once we got back. I worked with my lead and product manager to set up
+              a way for the team to report those issues.
             </p>
             <p>
               I&apos;ve also worked onsite in Japan, debugging live robots and fixing UI

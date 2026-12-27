@@ -1,19 +1,16 @@
 import { useInView } from '../hooks/useInView'
 import './Projects.css'
 
-// ─── Add your projects here when ready ───────────────────────────────────────
-// To add a project, add an object to this array and the placeholder will disappear.
-// Each project needs: id, title, description, tags (array), link (optional), github (optional)
-//
-// Example:
-// {
-//   id: 1,
-//   title: 'FocusForge',
-//   description: 'An AI-powered daily planner and habit tracker. Built with React, Node.js, and OpenAI.',
-//   tags: ['React', 'Node.js', 'AI', 'TypeScript'],
-//   link: 'https://focusforge.vercel.app',
-//   github: 'https://github.com/yourhandle/focusforge',
-// },
+const featured = {
+  title: 'Engineering Mastery',
+  image: '/projects/engineering-mastery.jpg',
+  imageAlt: 'Engineering Mastery library with topic lists and study progress by subject',
+  description: 'I built a study app where engineers can step through JavaScript execution, compare React rendering behaviour and practise system design interviews. It covers 97 topics across 12 subjects and saves progress in the browser.',
+  tags: ['React', 'TypeScript', 'MDX', 'Vite'],
+  github: 'https://github.com/Saif-Ansari/engineering-mastery',
+  link: 'https://engineering-mastery-three.vercel.app/',
+}
+
 const projects = [
   {
     id: 1,
@@ -85,25 +82,6 @@ function ProjectCard({ project }) {
   )
 }
 
-function Placeholder() {
-  return (
-    <div className="projects__placeholder fade-up" style={{ '--delay': '200ms' }}>
-      <div className="projects__placeholder-icon" aria-hidden="true">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-          <path d="M12 2L2 7l10 5 10-5-10-5z" />
-          <path d="M2 17l10 5 10-5" />
-          <path d="M2 12l10 5 10-5" />
-        </svg>
-      </div>
-      <p className="projects__placeholder-title">Projects coming soon</p>
-      <p className="projects__placeholder-desc">
-        Projects coming soon. Check back shortly.
-      </p>
-      <span className="projects__coming-badge">In progress</span>
-    </div>
-  )
-}
-
 export default function Projects() {
   const ref = useInView()
   return (
@@ -115,15 +93,23 @@ export default function Projects() {
         </h2>
         <div className="section-divider fade-up" style={{ '--delay': '140ms' }} />
 
-        {projects.length === 0 ? (
-          <Placeholder />
-        ) : (
-          <div className="projects__grid fade-up" style={{ '--delay': '200ms' }}>
-            {projects.map((project) => (
-              <ProjectCard key={project.id} project={project} />
-            ))}
+        <article className="projects__card projects__featured fade-up" style={{ '--delay': '180ms' }}>
+          <img className="projects__image" src={featured.image} alt={featured.imageAlt} width="1200" height="750" loading="lazy" />
+          <div>
+            <h3 className="projects__card-title">{featured.title}</h3>
+            <p className="projects__card-desc">{featured.description}</p>
+            <div className="projects__card-tags">
+              {featured.tags.map(tag => <span key={tag} className="projects__tag">{tag}</span>)}
+            </div>
+            <div className="projects__actions">
+              <a href={featured.link} target="_blank" rel="noopener noreferrer">Try the app ↗</a>
+              <a href={featured.github} target="_blank" rel="noopener noreferrer">View code ↗</a>
+            </div>
           </div>
-        )}
+        </article>
+        <div className="projects__grid fade-up" style={{ '--delay': '200ms' }}>
+          {projects.map(project => <ProjectCard key={project.id} project={project} />)}
+        </div>
       </div>
     </section>
   )
