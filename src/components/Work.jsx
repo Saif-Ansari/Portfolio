@@ -4,9 +4,9 @@ import './Work.css'
 const caseStudies = [
   {
     id: 1,
-    title: 'Redesigning the warehouse operator interface',
+    title: 'Redesigning the Robot Operator Interface',
     points: [
-      { label: 'The challenge', text: 'As customer requests grew, adding features to the existing layout made it harder to keep the interface clear for operators.' },
+      { label: 'The challenge', text: 'Warehouse operators work from a screen mounted on each robot. As customers requested new workflows, the original layout left little room to add features without crowding the display.' },
       { label: 'My approach', text: 'I proposed and led a redesign that gives us room to support new workflows while preserving the familiar experience for existing customers.' },
       { label: 'Customer feedback', text: 'We involved Customer Success from the start and demonstrated the redesign to customers before release. Their initial feedback was positive.' },
     ],

@@ -14,7 +14,7 @@ The simulation uses fictional data. It contains no customer code or warehouse re
 
 - [Picking rules](src/demo/pickingFlow.js) keep workflow transitions independent of rendering.
 - [Tests](src/demo/pickingFlow.test.js) exercise the workflow and its failure cases using the Node.js test runner.
-- [Operator interface](src/demo/Demo.jsx) connects the controls and robot visualisation to those rules.
+- [Robot operator interface](src/demo/Demo.jsx) connects the controls and robot visualisation to those rules.
 - [Case studies](src/components/Work.jsx) cover operator UX, bundle analysis, independent releases and fleet alerts.
 
 ## Run locally
