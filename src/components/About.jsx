@@ -8,9 +8,9 @@ const highlights = [
 ]
 
 const stats = [
-  { num: '~8', label: 'Years experience' },
+  { num: '3', label: 'Onsite assignments in Japan' },
   { num: '18 → 2 MB', label: 'Cloud platform bundle' },
-  { num: '~70%', label: 'Faster initial load' },
+  { num: '30', label: 'Shared UI components' },
 ]
 
 export default function About() {
@@ -20,8 +20,8 @@ export default function About() {
       <div className="container" ref={ref}>
         <p className="section-eyebrow fade-up">About me</p>
         <h2 className="section-title fade-up" style={{ '--delay': '80ms' }}>
-          Software for people<br />
-          <em>who work with robots</em>
+          From the warehouse floor<br />
+          <em>to the engineering team</em>
         </h2>
         <div className="section-divider fade-up" style={{ '--delay': '140ms' }} />
 
@@ -37,23 +37,18 @@ export default function About() {
         <div className="about__grid">
           <div className="about__text fade-up" style={{ '--delay': '340ms' }}>
             <p>
-              I&apos;m a Senior Frontend Engineer at Rapyuta Robotics, a Japanese
-              robotics company. I build the apps that warehouse operators and managers
-              use every day, and I like owning the work from the first spec to production.
+              I work at Rapyuta Robotics in India. On three assignments in Japan I’ve worked
+              alongside solutions engineers, investigated problems on live robots and supported
+              warehouse software releases.
             </p>
             <p>
-              I work with Customer Success to understand feature requests and what
-              warehouse teams are trying to do. I also help our engineering team
-              improve how we plan and deliver those features.
+              I now represent engineering in monthly feature reviews with Product and Customer Success.
+              When a request comes in, my first question is what the operator needs to do next,
+              especially when a scan fails or a robot stops responding.
             </p>
             <p>
-              During site visits, we often spotted problems that were hard to track
-              once we got back. I worked with my lead and product manager to set up
-              a way for the team to report those issues.
-            </p>
-            <p>
-              I&apos;ve also worked onsite in Japan, debugging live robots and fixing UI
-              issues alongside the people who run them.
+              I’m interested in senior frontend roles where I can work with customers,
+              own technical decisions and help other engineers grow.
             </p>
           </div>
 

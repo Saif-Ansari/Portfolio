@@ -21,13 +21,13 @@ export default function Hero() {
             <p className="hero__title">I build the apps warehouse teams use to <em>work with robots</em></p>
 
             <p className="hero__desc">
-              I build React and TypeScript applications for live fleet monitoring,
-              offline picking and warehouse operations. I own the work from
-              the first specification through production support.
+              I lead frontend development for warehouse robotics products.
+              I turn operator feedback into React and TypeScript interfaces
+              and help teams release changes independently.
             </p>
 
             <div className="hero__cta">
-              <a href="#contact" className="btn-primary">Get in touch</a>
+              <a href="#work" className="btn-primary">Explore my work</a>
               <a href="#demo" className="btn-ghost">Try the robot demo</a>
             </div>
           </div>

@@ -1,52 +1,48 @@
 import { useInView } from '../hooks/useInView'
 import './Work.css'
 
-// ─── Edit your case studies here ─────────────────────────────────────────────
-// Set inProgress: true for work that has no results yet.
 const caseStudies = [
   {
     id: 1,
-    title: 'Warehouse operations app',
+    title: 'Picking into multiple totes',
     points: [
-      { label: 'What it is', text: 'An app that warehouse operators and managers use to run their daily work on the floor.' },
-      { label: 'What I did', text: 'Owned it end to end. I wrote the product spec, designed the architecture, and built the Android app and the tablet web app.' },
-      { label: 'Result', text: 'One product for phone and tablet, plus a shared component library that our other mobile and tablet products can reuse.' },
+      { label: 'The constraint', text: 'One screen showed the current pick and the robot side by side. Adding more totes and upcoming picks left too little space for clear instructions.' },
+      { label: 'My decision', text: 'I proposed and built two views. Operators can switch between the item to pick and the totes that need it. A feature flag preserves the original layout for existing customers.' },
+      { label: 'Validation', text: 'I brought Customer Success into the design process early. We demonstrated the tested workflow to customers before release.' },
     ],
-    tags: ['React', 'TypeScript', 'Ionic', 'Capacitor'],
+    tags: ['React', 'TypeScript', 'Interaction design'],
   },
   {
     id: 2,
-    title: 'Cloud platform overhaul',
+    title: 'A cloud console from 18 MB to 2 MB',
     points: [
-      { label: 'The problem', text: 'The management console shipped a bundle of about 18 MB, and background workers were leaking memory.' },
-      { label: 'What I did', text: 'As the only frontend engineer on the project, I redesigned the UX, rebuilt the components, and fixed the leaks.' },
-      { label: 'Result', text: 'The bundle went down to about 2 MB, and the first load became about 70% faster.' },
+      { label: 'The problem', text: 'The management console for a cloud robotics platform shipped about 18 MB of frontend code. Background workers also kept running after users left a page.' },
+      { label: 'My investigation', text: 'As the sole frontend engineer, I used Webpack Bundle Analyzer to trace much of the size to unused Tailwind CSS bundled into JavaScript.' },
+      { label: 'Result', text: 'Removing unused styles and dependencies cut the bundle by about 89%. I also fixed worker, polling and event listener cleanup.' },
     ],
-    tags: ['React', 'Webpack 5', 'Performance', 'Jest'],
+    tags: ['Webpack', 'React', 'Performance'],
   },
   {
     id: 3,
-    title: 'Micro-frontends across products',
+    title: 'Independent releases for order management',
     points: [
-      { label: 'What it is', text: 'A way to split a large frontend into smaller apps that are built separately and work together as one.' },
-      { label: 'What I did', text: 'Introduced the approach at Rapyuta Robotics with Webpack Module Federation, starting with the Pick Assist robot product.' },
-      { label: 'Result', text: 'It was later adopted across our frontend products.' },
+      { label: 'The problem', text: 'Separate teams owned order management and the robot interface, but both had to coordinate releases from a single frontend.' },
+      { label: 'My decision', text: 'I led the extraction of order management into a micro-frontend. The host loads the module at runtime through Webpack Module Federation.' },
+      { label: 'Result', text: 'The teams could develop and release their modules independently while keeping a single application for operators.' },
     ],
-    tags: ['Module Federation', 'React', 'Architecture'],
+    tags: ['Module Federation', 'Frontend architecture'],
   },
   {
     id: 4,
-    title: 'Continuous improvement process',
-    inProgress: true,
+    title: 'Will the fleet be ready for the next shift?',
     points: [
-      { label: 'What I noticed', text: 'My colleagues and I kept seeing things to improve on site visits. Customers report bugs and blockers, but small improvements had no clear place to go.' },
-      { label: 'What I am building', text: 'One simple form for anyone who visits a warehouse: engineers, customer success, or PMs. AI helps analyze the reports, then we sort them by priority and turn them into tickets.' },
-      { label: 'The goal', text: 'Show that it works in our team first, then offer it to the whole company as an example.' },
+      { label: 'Customer request', text: 'Warehouse managers needed to see fleet charging trends and find individual robots that needed attention without constantly watching a dashboard.' },
+      { label: 'What I built', text: 'I designed and built a React dashboard and a Python service that processes live events, stores charging history and sends push alerts when charging stalls or robots report faults.' },
+      { label: 'Release status', text: 'The module has been tested and is awaiting rollout. The dashboard uses an existing event stream, while fault detection continues even when the app is closed.' },
     ],
-    tags: ['Process design', 'AI-assisted analysis', 'Teamwork'],
+    tags: ['Ionic', 'Python', 'FastAPI', 'SSE', 'Firebase'],
   },
 ]
-// ─────────────────────────────────────────────────────────────────────────────
 
 export default function Work() {
   const ref = useInView(0.05)
@@ -55,7 +51,7 @@ export default function Work() {
       <div className="container" ref={ref}>
         <p className="section-eyebrow fade-up">Selected work</p>
         <h2 className="section-title fade-up" style={{ '--delay': '80ms' }}>
-          Problems I&apos;ve <em>worked on</em>
+          Engineering <em>decisions</em>
         </h2>
         <div className="section-divider fade-up" style={{ '--delay': '140ms' }} />
 
@@ -64,7 +60,6 @@ export default function Work() {
             <article key={study.id} className="work__card fade-up" style={{ '--delay': `${200 + i * 80}ms` }}>
               <div className="work__card-header">
                 <h3 className="work__title">{study.title}</h3>
-                {study.inProgress && <span className="work__badge">In progress</span>}
               </div>
               <dl className="work__points">
                 {study.points.map((point) => (

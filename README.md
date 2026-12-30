@@ -1,89 +1,30 @@
-# Personal Portfolio — Saif Ansari
+# Saif Ansari · Senior Frontend Engineer
 
-A dark-themed personal portfolio built with React 18 + Vite. No UI frameworks — plain CSS per component.
+[Portfolio](https://saif-ansari.vercel.app/) · [Try the picking simulation](https://saif-ansari.vercel.app/#demo) · [Engineering decisions](https://saif-ansari.vercel.app/#work) · [Résumé (PDF)](https://saif-ansari.vercel.app/Saif-Ansari-Resume.pdf)
 
-**Live site:** https://saif-ansari.vercel.app
+I build interfaces for warehouse operators and cloud robotics teams. This React and Vite site pairs four engineering case studies with an interactive example you can run without an account.
 
----
+## Try a failure case
 
-## Tech Stack
+Start a pick, scan an item and put it into a tote. Cut the connection before finishing. The simulation blocks new actions while disconnected and keeps the existing counts when you reconnect. Try reporting a missing item on a second run.
 
-- **React 18** — component architecture
-- **Vite** — dev server and build
-- **Plain CSS** — one CSS file per component, no dependencies
+The simulation uses fictional data. It contains no customer code or warehouse records.
 
----
+## Read the code
 
-## Getting Started
+- [Picking rules](src/demo/pickingFlow.js) keep workflow transitions independent of rendering.
+- [Tests](src/demo/pickingFlow.test.js) exercise the workflow and its failure cases using the Node.js test runner.
+- [Operator interface](src/demo/Demo.jsx) connects the controls and robot visualisation to those rules.
+- [Case studies](src/components/Work.jsx) cover operator UX, bundle analysis, independent releases and fleet alerts.
 
-```bash
-npm install
-npm run dev
-# Opens at http://localhost:5173
+## Run locally
 
+Use Node.js 22 and npm.
+
+```sh
+npm ci
 npm test
-# Runs the tests for the picking demo
+npm run dev
 ```
 
----
-
-## Project Structure
-
-```
-src/
-  components/
-    Hero.jsx / Hero.css
-    Work.jsx / Work.css
-    About.jsx / About.css
-    Experience.jsx / Experience.css
-    Skills.jsx / Skills.css
-    Projects.jsx / Projects.css
-    Contact.jsx / Contact.css
-    Navbar.jsx / Navbar.css
-    Footer.jsx
-  demo/
-    pickingFlow.js        rules of the robot picking demo
-    pickingFlow.test.js   tests for those rules
-    Demo.jsx / Demo.css   the screen
-    Robot.jsx             the robot drawing
-  styles/
-    global.css
-  hooks/
-    useInView.js
-```
-
----
-
-## Deployment
-
-### GitHub Pages
-
-```bash
-npm install --save-dev gh-pages
-```
-
-Add to `package.json`:
-```json
-"homepage": "https://saif-ansari.github.io/portfolio",
-"scripts": {
-  "predeploy": "npm run build",
-  "deploy": "gh-pages -d dist"
-}
-```
-
-```bash
-npm run deploy
-```
-
-### Vercel
-
-Push to GitHub → import on vercel.com → deploy. No config needed.
-
----
-
-## Build
-
-```bash
-npm run build
-# Output in /dist
-```
+The demo runs without a backend. Set `VITE_FORMSPREE_URL` in `.env.local` to enable form delivery. Run `npm run build` to generate the production site in `dist/`.

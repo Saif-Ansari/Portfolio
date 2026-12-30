@@ -3,10 +3,10 @@ import './Skills.css'
 
 // ─── Edit your skills here ────────────────────────────────────────────────────
 const skillGroups = [
-  { id: 1, title: 'Core', skills: ['React', 'TypeScript', 'JavaScript', 'HTML', 'CSS', 'Tailwind CSS'] },
+  { id: 1, title: 'Core', skills: ['React', 'TypeScript', 'JavaScript', 'HTML', 'CSS', 'SCSS'] },
   { id: 2, title: 'Architecture & mobile', skills: ['Micro-frontends', 'Module Federation', 'Redux Toolkit', 'RTK Query', 'Ionic', 'Capacitor'] },
   { id: 3, title: 'Real-time & visualization', skills: ['WebSockets', 'SSE', 'ROS topics', 'Canvas', 'deck.gl', 'Mapbox', 'Recharts'] },
-  { id: 4, title: 'Testing, tooling & backend', skills: ['Jest', 'React Testing Library', 'MSW', 'Webpack 5', 'Git', 'Node.js', 'FastAPI'] },
+  { id: 4, title: 'Testing, tooling & backend', skills: ['Jest', 'React Testing Library', 'MSW', 'Webpack 5', 'Storybook', 'Git', 'Node.js', 'Python', 'FastAPI'] },
 ]
 // ─────────────────────────────────────────────────────────────────────────────
 

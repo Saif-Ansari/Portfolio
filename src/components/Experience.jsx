@@ -7,13 +7,12 @@ const experiences = [
     id: 1,
     date: '2022 – Present',
     company: 'Rapyuta Robotics · Bangalore',
-    role: 'Senior Frontend Engineer',
+    role: 'Senior Frontend Developer',
     highlights: [
-      'Own the warehouse operations app, led the Cloud Platform overhaul, and introduced micro-frontends (see Selected work).',
-      'Built a full-stack fleet monitoring Android app with live robot and charging updates, push notifications, and in-app alerts.',
-      'Built and shipped an offline-capable Android app for picking, stowing, replenishment, and auditing.',
-      'Built real-time robot state views with 2D canvas, and contributed to a fleet management platform with 3D visualisation.',
-      'Set up unit and integration testing standards across our frontend products.',
+      'Lead frontend development for Pick Assist robotics applications, review pull requests, finalise designs and mentor a junior engineer.',
+      'Designed and built a warehouse execution prototype for Android and tablets, starting from an initial product specification.',
+      'Built a shared Ionic React library with 30 components, haptic feedback, theming and Storybook examples. Distributed it internally through npm.',
+      'Wrote Jest and React Testing Library tests for operator workflows, including exceptions and scale errors.',
     ],
     tags: ['React', 'TypeScript', 'Ionic / Capacitor', 'Webpack Module Federation', 'Redux', 'deck.gl', 'ROS', 'WebSockets', 'SSE', 'Jest'],
   },
@@ -23,10 +22,10 @@ const experiences = [
     company: 'Kuliza Technologies · Bangalore',
     role: 'Frontend Developer',
     highlights: [
-      'Built data management dashboards for school IT admins (Managed Methods) — full-text search, filters, sorting, pagination, and security analytics visualised with Recharts.',
-      'Delivered production-ready responsive pages and WhatsApp / SMS quote-request flows for Acko Insurance.',
+      'Helped migrate ManagedMethods from jQuery to React. Built security dashboards with full-text search, filters, charts and infinite scrolling for school IT teams.',
+      'Built responsive React and Elm interfaces for Acko, including an insurance quote request flow over WhatsApp.',
     ],
-    tags: ['React', 'JavaScript', 'Recharts', 'Ant Design', 'CSS'],
+    tags: ['React', 'JavaScript', 'Elm', 'jQuery', 'Recharts'],
   },
 ]
 // ─────────────────────────────────────────────────────────────────────────────

@@ -174,3 +174,10 @@ section {
     padding: 0 1.5rem;
   }
 }
+
+:where(a, button, input, textarea):focus-visible {
+  outline: 2px solid var(--accent2);
+  outline-offset: 4px;
+}
+
+section[id] { scroll-margin-top: 4rem; }

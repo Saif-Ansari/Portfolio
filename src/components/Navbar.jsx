@@ -1,9 +1,7 @@
 import { useState, useEffect } from 'react'
 import './Navbar.css'
 
-// ─── To update the resume, upload a new version of the file in Google Drive (the link stays the same) ───
-const RESUME_URL = 'https://drive.google.com/file/d/14cEOxTmGl4FIe91sIi6onz8abaCt2jci/view'
-// ─────────────────────────────────────────────────────────────────────────────
+const RESUME_URL = '/Saif-Ansari-Resume.pdf'
 
 const links = [
   { label: 'Work', href: '#work' },

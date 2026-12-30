@@ -207,7 +207,7 @@ export default function Demo() {
       <div className="container">
         <h2 className="section-title">Pick an order with a robot</h2>
         <p className="demo__intro">
-          This is the kind of screen I build. You are the warehouse operator. Load the totes,
+          This is a simulation I built with fictional data. You are the operator. Load the totes,
           pick two products, and unload. Then try it again with an item missing or the connection cut.
         </p>
 
