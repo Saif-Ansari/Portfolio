@@ -7,7 +7,7 @@ const caseStudies = [
     title: 'Redesigning the Robot Operator Interface',
     points: [
       { label: 'The challenge', text: 'Warehouse operators work from a screen mounted on each robot. As customers requested new workflows, the original layout left little room to add features without crowding the display.' },
-      { label: 'My approach', text: 'I proposed and led a redesign that gives us room to support new workflows while preserving the familiar experience for existing customers.' },
+      { label: 'My approach', text: 'I identified where the layout would become crowded and led a redesign to support new workflows. We kept the original layout available for existing customers.' },
       { label: 'Customer feedback', text: 'We involved Customer Success from the start and demonstrated the redesign to customers before release. Their initial feedback was positive.' },
     ],
     tags: ['React', 'TypeScript', 'Interaction design'],
