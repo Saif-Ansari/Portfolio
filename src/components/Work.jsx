@@ -4,11 +4,11 @@ import './Work.css'
 const caseStudies = [
   {
     id: 1,
-    title: 'Picking into multiple totes',
+    title: 'Redesigning the warehouse operator interface',
     points: [
-      { label: 'The constraint', text: 'One screen showed the current pick and the robot side by side. Adding more totes and upcoming picks left too little space for clear instructions.' },
-      { label: 'My decision', text: 'I proposed and built separate views for item instructions and tote placement so each step has room for the details operators need. A feature flag preserves the original layout for existing customers.' },
-      { label: 'Validation', text: 'I brought Customer Success into the design process early. We demonstrated the tested workflow to customers before release.' },
+      { label: 'The challenge', text: 'As customer requests grew, adding features to the existing layout made it harder to keep the interface clear for operators.' },
+      { label: 'My approach', text: 'I proposed and led a redesign that gives us room to support new workflows while preserving the familiar experience for existing customers.' },
+      { label: 'Customer feedback', text: 'We involved Customer Success from the start and demonstrated the redesign to customers before release. Their initial feedback was positive.' },
     ],
     tags: ['React', 'TypeScript', 'Interaction design'],
   },
