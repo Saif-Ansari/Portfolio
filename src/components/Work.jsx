@@ -7,7 +7,7 @@ const caseStudies = [
     title: 'Picking into multiple totes',
     points: [
       { label: 'The constraint', text: 'One screen showed the current pick and the robot side by side. Adding more totes and upcoming picks left too little space for clear instructions.' },
-      { label: 'My decision', text: 'I proposed and built two views. Operators can switch between the item to pick and the totes that need it. A feature flag preserves the original layout for existing customers.' },
+      { label: 'My decision', text: 'I proposed and built separate views for item instructions and tote placement so each step has room for the details operators need. A feature flag preserves the original layout for existing customers.' },
       { label: 'Validation', text: 'I brought Customer Success into the design process early. We demonstrated the tested workflow to customers before release.' },
     ],
     tags: ['React', 'TypeScript', 'Interaction design'],
